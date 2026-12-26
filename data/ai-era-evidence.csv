@@ -1,0 +1,44 @@
+chart,label,a,b,kind
+gap,"EY 2026 Work Reimagined (21,500 employees)",95,35,use AI at work|work actually redesigned around AI
+gap,"Anthropic State of AI Agents (500+ leaders)",86,42,coding agents in production|trust agents to lead the work
+gap,"Tempo AI in Portfolio Mgmt (300 leaders)",47,33,use AI tools|delegate real delivery work to agents
+gap,"BCG CEO survey (152 CEOs)",90,26,see some AI benefit|AI embedded in a broader transformation
+gap,"EY Trust in Agentic AI (1,754 leaders)",99,6,had an agent issue or near miss|run a full agent chain of control
+effect,"METR RCT 2025: experienced developers' speed",-19,,rct
+effect,"METR 2026 follow-up: returning developers (not significant)",18,,rct
+effect,"Anthropic and MIT RCT: research projects started",14,,rct
+effect,"Anthropic and MIT RCT: finished papers at 6 months",0,,rct
+effect,"Cui et al (Management Science, 4,867 developers): completed tasks",26.08,,rct
+effect,"Microsoft command-line coding agents (synthetic control): merged PRs per engineer per day",24,,platform
+effect,"Sarkar (Cursor data, 119,960 users): weekly merges",39,,platform
+effect,"Atlassian Rovo (45 days): items moved to In Progress",30,,vendor
+effect,"IDC for Anthropic (4 firms): engineering time saved",46.7,,vendor
+pm,"Save 2+ hours a week",70,,tpm
+pm,"Save a full day or more a week",15,,tpm
+pm,"Use AI for meeting summaries",83,,tpm
+pm,"Use AI for cross-program dependencies",38,57,tpm
+yoy,"Use AI at work",75,95,EY Work Reimagined: 2024 vs 2026
+yoy,"Use AI every day",23,68,EY Work Reimagined: 2024 vs 2026
+funnel,"Piloting or using AI in project delivery",91,,tempo
+funnel,"Actively using AI tools",47,,tempo
+funnel,"Delegating real delivery work to agents",33,,tempo
+funnel,"All 7 AI capabilities plus agents in production",6,,tempo
+minutes,"Searching for existing information",26,,21-30
+minutes,"Writing an email",25,,20-30
+minutes,"Summarising information or research",24,,20-28
+minutes,"Producing or editing written materials",20,,15-24
+minutes,"Scheduling meetings",19,,16-23
+minutes,"Checking own writing",17,,13-21
+minutes,"Data analysis or coding",15,,12-19
+minutes,"Transcribing or summarising meetings",9,,5-13
+skill,"Beginner",15,,tpm
+skill,"Developing",37,,tpm
+skill,"Intermediate",40,,tpm
+skill,"Advanced",63,,tpm
+control,"Stopped an incorrect agent action before impact",77,62,With a chain of control|Without
+control,"Task-level time or cost savings is a top outcome",64,39,With a chain of control|Without
+control,"Trust agents with financial transactions without prior approval",54,33,With a chain of control|Without
+control,"Reinvest gains in tech or business transformation",65,53,With a chain of control|Without
+cohort,"Cannot attribute AI work vs human work",6,37,AI-enabled leaders (18 of 300)|Everyone else
+cohort,"Cannot tie AI spend to ROI",17,39,AI-enabled leaders (18 of 300)|Everyone else
+cohort,"Duplicating work with AI",28,46,AI-enabled leaders (18 of 300)|Everyone else

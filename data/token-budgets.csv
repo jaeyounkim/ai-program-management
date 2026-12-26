@@ -1,0 +1,24 @@
+company,who,type,low,high
+OpenAI,90th percentile researcher,actual,151900,151900
+Rippling,heaviest-spending engineer,actual,50000,50000
+Zapier,heaviest users,actual,30000,30000
+StrongDM,per engineer (rule of thumb),target,21700,21700
+NVIDIA,engineers (CEO target),target,20833,20833
+OpenAI,median researcher,actual,13020,13020
+Microsoft,one division's ceiling (reported),cap,10000,10000
+Revolut,"engineers, before self-hosting",actual,1000,10000
+Apple,"some engineers, $200/day cap",cap,4340,4340
+Apple,"non-engineering groups, $100/day cap",cap,2170,2170
+Workday,employees (reported),cap,2000,2000
+Stripe,employees (reported),cap,2000,2000
+JPMorgan,some Claude Code engineers,cap,2000,2000
+Atlassian,R&D staff,cap,500,2000
+Uber,per agentic coding tool,cap,1500,1500
+Naver,all employees,cap,1000,1000
+Salesforce,by role,cap,100,1000
+Tesla,employees,cap,867,867
+Datadog,"engineers, Claude Code",actual,496,679
+Samsung,Tier 4 staff (reported),cap,500,500
+Nexon,all employees,cap,250,250
+Anthropic benchmark,average Claude Code developer,actual,150,250
+Accenture,employees,cap,29,29
